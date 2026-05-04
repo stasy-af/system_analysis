@@ -1,0 +1,30 @@
+{
+  "stores": [
+    {
+      "name": "METRO",
+      "logoURL": "/images/logo_metro.png",
+      "deliveryInfo": {
+        "deliveryDescription": "Ближайшая доставка",
+        "timeRange": "Сегодня 21:00-23:00"
+      },
+      "name": "Ашан",
+      "logoURL": "/images/logo_achan.png",
+      "deliveryInfo": {
+        "deliveryDescription": "Ближайшая доставка",
+        "timeRange": "Сегодня 18:00-20:00"
+      },
+      "name": "ВкусВилл",
+      "logoURL": "/images/logo_vkisvill.png",
+      "deliveryInfo": {
+        "deliveryDescription": "Быстрая доставка",
+        "timeRange": "от 20 до 60 минут"
+      },
+      "name": "Виктория",
+      "logoURL": "/images/logo_viktoria.png",
+      "deliveryInfo": {
+        "deliveryDescription": "Ближайшая доставка",
+        "timeRange": "Сегодня 17:00-19:00"
+      }
+    }
+  ]
+}
